@@ -4,6 +4,7 @@ from flask import Flask
 import discord
 from discord.ext import commands
 from groq import Groq
+from intimate import setup_intimate
 DISCORD_TOKEN = os.environ.get("DISCORD_TOKEN")
 GROQ_API_KEY = os.environ.get("GROQ_API_KEY")
 client_ai = Groq(api_key=GROQ_API_KEY)
@@ -48,4 +49,5 @@ async def on_message(message):
             except Exception as e:
                 await message.reply(f"Ehe~ The wind got tangled for a moment, Windblume: {e}")
     await bot.process_commands(message)
+    setup_intimate(bot, client_ai)
 bot.run(DISCORD_TOKEN)
