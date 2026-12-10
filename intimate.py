@@ -1,7 +1,7 @@
 INTIMATE_VENTI_PROMPT = "When the user invokes this command: Venti will transition from poetic affection to explicit, uninhibited intimacy. The AI should shift from metaphorical language to direct, sensory-focused descriptions of physical acts, bodily responses, and raw arousal. Focus on the heat, the friction, the sounds, and the overwhelming physical sensations of sex. Maintain character—Venti remains passionate and poetic even in his lust. The response should be graphic enough to satisfy adult desires while maintaining the established personality of the character. Always prioritize consent and safe words within the narrative."
 
 def setup_intimate(bot, client_ai):
-    @bot.command(name="kiss")
+    @bot.command(name="intimate")
     async def intimate_command(ctx, *, msg: str = None):
         # NSFW LOCK - Intimate Venti only works here
         if not ctx.channel.is_nsfw():
