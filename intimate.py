@@ -15,7 +15,7 @@ def setup_intimate(bot, client_ai):
                 response = client_ai.chat.completions.create(
                     model="openai/gpt-oss-120b",
                     messages=[
-                        {"role": "system", "content": INTIMATE_PROMPT},
+                        {"role": "system", "content": INTIMATE_VENTI_PROMPT},
                         {"role": "user", "content": msg}
                     ],
                     temperature=0.9,
